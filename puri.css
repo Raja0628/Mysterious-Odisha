@@ -1,0 +1,55 @@
+.body{
+    margin: 0;
+  font-family: Arial, Helvetica, sans-serif;
+  height: 100vh;
+}
+#headding{
+    color:black;
+    text-transform: capitalize;
+    font-size:3em;
+    text-shadow: 3px 3px 3px #ababab;
+    text-decoration:none;
+}
+#capction{
+  text-align: center;
+}
+#describe-one{
+    text-indent:136px;
+    letter-spacing:0.34px;
+    font-size:20px;
+    word-spacing:0.1cm;  
+}
+#describe-zero{
+  text-indent:136px;
+  letter-spacing:0.34px;
+  font-size:20px;
+  word-spacing:0.1cm;  
+}
+#temple{
+  border: 2px solid rgb(75, 58, 58);
+  display:block;
+  margin-left: auto;
+  margin-right: auto;
+  width: 50%;;
+  height:auto;
+}
+#jaga{
+  border: 3px solid  rgb(75, 58, 58) ;
+  display: block;
+  height: 420px;
+   width: 300px;
+   margin-left: auto;
+ margin-right: auto;
+}
+iframe{
+  width:80%;
+  height:300px;
+}
+#frame{
+  margin-left:0px;
+}
+#help{
+  font-size: 20px;
+  text-transform: uppercase;
+  text-align:;
+}
